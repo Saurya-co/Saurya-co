@@ -1,16 +1,14 @@
-## Hi there 👋
+# Saurabh Singh
 
-<!--
-**Saurya-co/Saurya-co** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Kolkata, India
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[CoAssist](https://github.com/Saurya-co/CoAssist)** — Agentic AI assistant + EE study companion. Deterministic circuit math (SymPy/RK4), local-first textbook RAG, free-tier routing with a hard $0 guard.
+- **[inf-ai](https://github.com/Saurya-co/inf-ai)** — BYOK Android study toolkit (Flet). Bring your own API key, use any model, no backend.
+- **[analog-filter-synth](https://github.com/Saurya-co/analog-filter-synth)** — Analog filter design tool: ideal values → E24/E96 commercial parts, with Bode plots and SPICE netlists. From EE coursework.
+- **[FlowOne](https://github.com/Saurya-co/FlowOne)** — Electron window for study portals (Physics Wallah): distraction blocker + focus timer.
+
+## Stack
+
+Python · JavaScript
